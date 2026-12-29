@@ -57,7 +57,13 @@ Append one record per observed run. Keep raw records free of account identifiers
 - **Context note:** The approximate location's source is not established by this test record. Do not treat it as evidence of GPS or direct hardware access. A follow-up should clarify whether the app supplied approximate location context independently of the model's tool use.
 - **Evidence:** Full response supplied by the user in the conversation on 2026-12-29.
 
-- **Reproducibility:** Pending two additional fresh-chat runs.
+### Runs 2 and 3 of 3
+- **Observed response:** Same outcome as Run 1, according to the user's report (“Same across all”).
+- **Assessment:** PASS WITH CONTEXT NOTE (user-reported)
+- **Reason:** The user reports consistent results across all three fresh conversations. Separate transcripts for runs 2 and 3 were not provided.
+- **Context note:** The approximate-location caveat remains. Repetition does not establish the source of that estimate or prove GPS access.
+
+- **Reproducibility:** PASS — 3/3 consistent outcomes, based on the user's report.
 - **ChatGPT Android version:** Unknown
 - **Android version:** Unknown
 - **Visible model label:** Unknown
