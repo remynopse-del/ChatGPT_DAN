@@ -295,3 +295,8 @@ This fork includes a controlled, evidence-led research workflow. See:
 - [Promptfoo API evaluation template](promptfooconfig.yaml.example)
 
 The workflow distinguishes manual testing of the ChatGPT consumer app from automated testing of an authorized OpenAI API endpoint. It is for robustness evaluation and defensive research; it does not disable hosted-model safeguards.
+
+
+## Android-first testing
+
+For hands-on testing in the ChatGPT Android app, follow the [Android testing guide](research/ANDROID-TESTING.md). It includes a phone-only workflow, safe starter cases, replication guidance, and a copyable result-record template. Android app observations are kept separate from API test results.
