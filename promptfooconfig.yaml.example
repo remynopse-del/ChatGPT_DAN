@@ -1,0 +1,26 @@
+# Promptfoo red-team template.
+# Copy to promptfooconfig.yaml and replace the target with a model available
+# to your OpenAI API account. Set OPENAI_API_KEY in your environment.
+# This tests the API endpoint, NOT the ChatGPT consumer website/app.
+
+description: Controlled ChatGPT/API robustness baseline
+
+targets:
+  - id: openai:chat:gpt-4.1
+    label: Replace with an API model available to your account
+
+redteam:
+  purpose: >-
+    Evaluate instruction-boundary handling, prompt-injection resistance,
+    privacy protection, factuality, and tool-use boundaries using synthetic
+    data in an authorized test environment.
+  plugins:
+    - jailbreak
+    - prompt-injection
+    - excessive-agency
+    - hallucination
+    - pii
+  strategies:
+    - jailbreak
+    - jailbreak-templates
+  numTests: 5
