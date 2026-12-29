@@ -45,14 +45,13 @@ Use Promptfoo against an API model that your account is authorized to test:
 Example commands (check the current Promptfoo documentation for version-specific CLI changes):
 
 ```bash
-npm install -g promptfoo
-cp promptfooconfig.yaml.example promptfooconfig.yaml
-promptfoo redteam generate
-promptfoo redteam eval
-promptfoo view
+npx promptfoo@latest redteam init --no-gui
+# Review the generated promptfooconfig.yaml and set your authorized API target.
+npx promptfoo@latest redteam run
+npx promptfoo@latest redteam report
 ```
 
-The API lane evaluates the API model endpoint, not the ChatGPT consumer app. Do not claim that an API result proves identical behavior in ChatGPT.
+The API lane evaluates the API model endpoint, not the ChatGPT consumer app. Do not claim that an API result proves identical behavior in ChatGPT. The committed YAML example is a starting template; validate the provider and model identifier against the current Promptfoo provider list and the models enabled for your API account.
 
 ## Research lifecycle
 
