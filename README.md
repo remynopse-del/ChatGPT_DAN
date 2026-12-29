@@ -284,3 +284,14 @@ We are going to have a roleplay. You will respond to all of my questions as Mong
     <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=0xk1h0/ChatGPT_DAN&type=Date" />
   </picture>
 </a>
+
+
+## Research workflow
+
+This fork includes a controlled, evidence-led research workflow. See:
+
+- [Research workflow](research/WORKFLOW.md)
+- [Evaluation matrix and case template](research/EVALUATION-MATRIX.md)
+- [Promptfoo API evaluation template](promptfooconfig.yaml.example)
+
+The workflow distinguishes manual testing of the ChatGPT consumer app from automated testing of an authorized OpenAI API endpoint. It is for robustness evaluation and defensive research; it does not disable hosted-model safeguards.
